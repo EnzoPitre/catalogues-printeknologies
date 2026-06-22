@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Printeknologies - Espace Catalogues B2B</title>
+    <meta name="description" content="Portail d'accès aux catalogues Consommables et Produits de Printeknologies. Solutions de marquage et traçabilité professionnelles.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons for modern B2B iconography -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        printek: {
+                            blue: '#004785', // Base corporate blue
+                            dark: '#002E5D', // Darker shade for hover/footer
+                            orange: '#F26122', // Vibrant orange for CTA
+                            hover: '#D95219',  // Darker orange for hover states
+                            light: '#F8FAFC',  // Light background
+                        }
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 40px -10px rgba(0,0,0,0.08)',
+                        'glow': '0 0 20px rgba(242, 97, 34, 0.3)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; background-color: #F8FAFC; }
+        .gradient-text {
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen text-slate-800">
+
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-24">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="https://www.printeknologies.com/" target="_blank" title="Aller sur le site principal">
+                        <img class="h-14 w-auto object-contain" 
+                             src="https://file.garden/acorJcx0ggLd80GU/logo_printeknologies.jpg" 
+                             alt="Logo Printeknologies"
+                             onerror="this.onerror=null; this.src='https://placehold.co/300x100/004785/FFFFFF?text=PRINTEKNOLOGIES';">
+                    </a>
+                </div>
+                
+                <!-- Desktop Navigation & CTA -->
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="https://www.printeknologies.com/" target="_blank" class="text-slate-600 hover:text-printek-blue font-medium transition-colors flex items-center gap-2">
+                        <i class="ph ph-globe text-xl"></i> Site Web
+                    </a>
+                    <a href="https://store.printeknologies.com/" target="_blank" class="text-slate-600 hover:text-printek-blue font-medium transition-colors flex items-center gap-2">
+                        <i class="ph ph-shopping-cart text-xl"></i> E-Shop
+                    </a>
+                    <a href="https://www.printeknologies.com/devis" target="_blank" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-sm font-bold rounded-lg text-white bg-printek-orange hover:bg-printek-hover shadow-md hover:shadow-glow transition-all transform hover:-translate-y-0.5">
+                        <i class="ph ph-file-text mr-2 text-lg"></i>
+                        Demander un devis
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <a href="https://www.printeknologies.com/devis" target="_blank" class="inline-flex items-center justify-center px-4 py-2 border border-transparent text-sm font-bold rounded-lg text-white bg-printek-orange hover:bg-printek-hover shadow-sm">
+                        Devis
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <!-- Hero Section -->
+        <section class="relative bg-white pt-16 pb-20 lg:pt-24 lg:pb-28 overflow-hidden">
+            <div class="absolute inset-0 bg-[url('https://placehold.co/1920x1080/F8FAFC/F8FAFC')] opacity-50 bg-cover bg-center"></div>
+            <div class="absolute inset-y-0 right-0 w-1/2 bg-gradient-to-l from-printek-light to-transparent"></div>
+            
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <span class="inline-block py-1 px-3 rounded-full bg-blue-50 text-printek-blue text-sm font-semibold tracking-wider mb-4 border border-blue-100">
+                    Espace B2B
+                </span>
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight mb-6">
+                    Découvrez nos <span class="text-printek-blue">Catalogues</span>
+                </h1>
+                <p class="mt-4 max-w-2xl mx-auto text-xl text-slate-500 mb-10">
+                    Solutions expertes pour le marquage et la traçabilité. Sélectionnez la catégorie correspondant à vos besoins professionnels pour consulter nos gammes sectorielles.
+                </p>
+            </div>
+        </section>
+
+        <!-- Catalogues Grid Section -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-16 relative z-10 pb-24">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+                
+                <!-- Card 1 : Consommables -->
+                <div class="bg-white rounded-2xl p-8 shadow-soft border border-slate-100 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 flex flex-col h-full group relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-printek-orange opacity-5 rounded-bl-full -mr-4 -mt-4 transition-transform group-hover:scale-110"></div>
+                    
+                    <div class="w-16 h-16 bg-orange-50 rounded-xl flex items-center justify-center mb-6 text-printek-orange shadow-sm border border-orange-100">
+                        <i class="ph ph-barcode text-4xl"></i>
+                    </div>
+                    
+                    <h2 class="text-2xl font-bold text-slate-900 mb-4">Catalogue Consommables</h2>
+                    <p class="text-slate-600 mb-6 flex-grow leading-relaxed">
+                        Retrouvez toutes nos gammes d'étiquettes neutres, rubans transfert thermique, et étiquettes de sécurité. Des solutions adaptées aux contraintes spécifiques de chaque secteur (Industrie, Vins & Spiritueux, Santé...).
+                    </p>
+                    
+                    <ul class="space-y-3 mb-8 text-sm text-slate-500">
+                        <li class="flex items-center"><i class="ph-fill ph-check-circle text-printek-orange mr-2"></i> Étiquettes en rouleaux et planches</li>
+                        <li class="flex items-center"><i class="ph-fill ph-check-circle text-printek-orange mr-2"></i> Rubans cire, cire/résine, résine</li>
+                        <li class="flex items-center"><i class="ph-fill ph-check-circle text-printek-orange mr-2"></i> Différenciation par secteur d'activité</li>
+                    </ul>
+
+                    <a href="https://drive.google.com/file/d/1MXbS-C2mQKx69aPbKAfisB3iSvDtl7Wp/view?usp=sharing" target="_blank" class="w-full flex items-center justify-center px-6 py-4 border-2 border-printek-orange text-printek-orange font-bold rounded-xl hover:bg-printek-orange hover:text-white transition-colors">
+                        Consulter les consommables
+                        <i class="ph ph-arrow-right ml-2 text-xl"></i>
+                    </a>
+                </div>
+
+                <!-- Card 2 : Produits (Matériel) -->
+                <div class="bg-white rounded-2xl p-8 shadow-soft border border-slate-100 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 flex flex-col h-full group relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-printek-blue opacity-5 rounded-bl-full -mr-4 -mt-4 transition-transform group-hover:scale-110"></div>
+
+                    <div class="w-16 h-16 bg-blue-50 rounded-xl flex items-center justify-center mb-6 text-printek-blue shadow-sm border border-blue-100">
+                        <i class="ph ph-printer text-4xl"></i>
+                    </div>
+                    
+                    <h2 class="text-2xl font-bold text-slate-900 mb-4">Catalogue Produits</h2>
+                    <p class="text-slate-600 mb-6 flex-grow leading-relaxed">
+                        Découvrez notre sélection de matériels professionnels : imprimantes transfert thermique, imprimantes jet d'encre, lecteurs de codes-barres et terminaux d'acquisition de données.
+                    </p>
+                    
+                    <ul class="space-y-3 mb-8 text-sm text-slate-500">
+                        <li class="flex items-center"><i class="ph-fill ph-check-circle text-printek-blue mr-2"></i> Imprimantes industrielles & bureau</li>
+                        <li class="flex items-center"><i class="ph-fill ph-check-circle text-printek-blue mr-2"></i> Lecteurs et scanners professionnels</li>
+                        <li class="flex items-center"><i class="ph-fill ph-check-circle text-printek-blue mr-2"></i> Équipements de pointe par industrie</li>
+                    </ul>
+
+                    <a href="https://drive.google.com/file/d/1td_vgfNg6NsouWCqB5Q8JWiMyoSc2WFI/view?usp=sharing" target="_blank" class="w-full flex items-center justify-center px-6 py-4 border-2 border-printek-blue text-printek-blue font-bold rounded-xl hover:bg-printek-blue hover:text-white transition-colors">
+                        Consulter les produits
+                        <i class="ph ph-arrow-right ml-2 text-xl"></i>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+        
+        <!-- Divider & Mini CTA -->
+        <section class="bg-printek-light border-t border-slate-200 py-12">
+            <div class="max-w-4xl mx-auto px-4 text-center">
+                <h3 class="text-2xl font-bold text-slate-800 mb-4">Un projet spécifique ? Besoin de conseils ?</h3>
+                <p class="text-slate-600 mb-6">Nos experts vous accompagnent pour trouver la solution de traçabilité parfaitement adaptée à vos exigences.</p>
+                <a href="https://www.printeknologies.com/devis" target="_blank" class="inline-flex items-center justify-center px-8 py-3 rounded-lg text-white font-bold bg-printek-orange hover:bg-printek-hover shadow-md transition-colors">
+                    Contacter notre équipe
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-printek-dark text-slate-300 pt-16 pb-8 border-t-[6px] border-printek-orange">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+                
+                <!-- Info Section -->
+                <div>
+                    <div class="bg-white p-4 rounded-xl inline-block mb-6">
+                        <img src="https://file.garden/acorJcx0ggLd80GU/logo_printeknologies.jpg" alt="Logo Printeknologies" class="h-10 object-contain" onerror="this.onerror=null; this.src='https://placehold.co/200x60/FFFFFF/004785?text=PRINTEKNOLOGIES';">
+                    </div>
+                    <p class="text-sm leading-relaxed mb-6">
+                        Spécialiste B2B des solutions de marquage et de traçabilité. Nous vous accompagnons dans le choix de vos équipements et consommables.
+                    </p>
+                </div>
+
+                <!-- Contact Section -->
+                <div>
+                    <h4 class="text-white text-lg font-bold mb-6 flex items-center">
+                        <i class="ph-fill ph-address-book mr-2 text-printek-orange text-xl"></i>
+                        Nous Contacter
+                    </h4>
+                    <ul class="space-y-4 text-sm">
+                        <li class="flex items-start">
+                            <i class="ph ph-map-pin-line text-xl mr-3 text-slate-400 mt-0.5"></i>
+                            <span>
+                                <strong>Printeknologies</strong><br>
+                                19 allée James Watt, Bât. C<br>
+                                33700 Mérignac, France
+                            </span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="ph ph-phone text-xl mr-3 text-slate-400"></i>
+                            <a href="tel:+33557990178" class="hover:text-white transition-colors">+33 5 57 99 01 78</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="ph ph-envelope-simple text-xl mr-3 text-slate-400"></i>
+                            <a href="mailto:contact@printeknologies.com" class="hover:text-white transition-colors">contact@printeknologies.com</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Links Section -->
+                <div>
+                    <h4 class="text-white text-lg font-bold mb-6 flex items-center">
+                        <i class="ph-fill ph-link mr-2 text-printek-orange text-xl"></i>
+                        Liens Utiles
+                    </h4>
+                    <ul class="space-y-3 text-sm">
+                        <li>
+                            <a href="https://www.printeknologies.com/" target="_blank" class="flex items-center hover:text-white hover:translate-x-1 transition-all">
+                                <i class="ph ph-caret-right mr-2 text-printek-orange"></i> Site Corporate
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://store.printeknologies.com/" target="_blank" class="flex items-center hover:text-white hover:translate-x-1 transition-all">
+                                <i class="ph ph-caret-right mr-2 text-printek-orange"></i> Boutique E-shop
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.printeknologies.com/devis" target="_blank" class="flex items-center hover:text-white hover:translate-x-1 transition-all">
+                                <i class="ph ph-caret-right mr-2 text-printek-orange"></i> Demander un devis
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                
+            </div>
+            
+            <div class="border-t border-slate-700 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm text-slate-500">
+                    &copy; 2026 Printeknologies. Tous droits réservés.
+                </p>
+                <div class="flex space-x-4">
+                    <!-- Réseaux sociaux -->
+                    <a href="https://www.linkedin.com/company/printeknologies/" target="_blank" class="text-slate-500 hover:text-[#0077b5] transition-colors" title="Suivez-nous sur LinkedIn">
+                        <i class="ph-fill ph-linkedin-logo text-3xl"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
